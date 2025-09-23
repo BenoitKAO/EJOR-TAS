@@ -1,5 +1,3 @@
----
-
 **Electronic Supplementary Materials**
 
 This Electronic Supplementary Materials provides supplementary materials to the main article, "An Efficient Timeline Segmentation Algorithm for Ex-Post Allocation of Divisible Resources in Concurrent Operations across Overlapping Time Intervals with Application to Manufacturing Systems." It includes the full Python code implementation of the Timeline Segmentation Algorithm (TSA), the script used to generate the synthetic datasets for the computational study, and a formal proof of the algorithm's time complexity.
@@ -305,5 +303,3 @@ This section provides the detailed, simulated datasets used for the Alpha Electr
 | 2023-10-23        | 1            | CNC-A                 | 08:00                  | 16:00                | 120                         | 70                          |
 | 2023-10-23        | 2            | CNC-A                 | 16:00                  | 24:00                | 110                         | 65                          |
 | 2023-10-23        | 1            | SMT-X                 | 08:00                  | 16:00                | 250 (PCBs)                  | 0                           |
-
----
